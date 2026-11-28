@@ -1158,7 +1158,7 @@ The object height is 30 pixels.
 
 Therefore:
 
-\\[ 270-30=240 \\]
+$$[ 270-30=240 \]$$
 
 The bottom position of the object must be 240 pixels.
 
@@ -1210,7 +1210,7 @@ The game needs to detect when the red character touches a green obstacle.
 
 [phaser.discourse.group](https://phaser.discourse.group/t/use-object-layers-of-tilemap-for-collision-detection/14007?utm_source=chatgpt.com)
 
-Your PDF uses a function called:
+ PDF uses a function called:
 
 ```
 this.crashWith = function(otherobj) {
@@ -1758,7 +1758,7 @@ These are the two definitions your lecturer specifically highlights in the PDF.
 
 # PUTTING THE KNOWLEDGE INTO PRACTICE
 
-Since you're learning game development, let's actually run a small version of the game.
+
 
 You can use Visual Studio Code and Google Chrome.
 
@@ -2105,9 +2105,7 @@ C. A programming language
 
 D. A graphics card
 
-Submit answers
 
-My recommendation: Don't rush into the next lesson yet. Make sure you understand the `component()`, `update()`, `newPos()`, `crashWith()` and `updateGameArea()` functions. These are the heart of the practical programming section.
 
-We can then build the complete game together, line by line.
-This is my first java script game live at https://stephiewahome-hue.github.io/game-project/
+
+This is my first java script game live at https://stephiewahome-hue.github.io/javascriptgame/
